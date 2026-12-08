@@ -31,6 +31,7 @@ import net.satisfy.foundation.storage.StorageBlockEntityRenderer;
 import net.satisfy.brewery.client.renderer.entity.BeerElementalAttackRenderer;
 import net.satisfy.brewery.client.renderer.entity.BeerElementalRenderer;
 import net.satisfy.brewery.core.block.PatternedWoolBlock;
+import net.satisfy.brewery.core.block.TableBlock;
 import net.satisfy.brewery.core.registry.EntityTypeRegistry;
 import net.satisfy.brewery.core.registry.StorageTypeRegistry;
 
@@ -53,7 +54,10 @@ public class BreweryClient {
 
         ColorHandlerRegistry.registerBlockColors((state, world, pos, tintIndex) ->
                 tintIndex == 0 ? PatternedWoolBlock.getTint(state.getValue(PatternedWoolBlock.COLOR)) : -1,
-                PATTERNED_WOOL, PATTERNED_CARPET_BLOCK, TABLE);
+                PATTERNED_WOOL, PATTERNED_CARPET_BLOCK);
+        ColorHandlerRegistry.registerBlockColors((state, world, pos, tintIndex) ->
+                tintIndex == 0 && state.getValue(TableBlock.HAS_TABLECLOTH) ? PatternedWoolBlock.getTint(state.getValue(PatternedWoolBlock.COLOR)) : -1,
+                TABLE);
         ColorHandlerRegistry.registerItemColors((stack, tintIndex) -> {
             if (tintIndex != 0) {
                 return -1;

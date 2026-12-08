@@ -1,3 +1,24 @@
+[2.1.15]
+
+**Fixed**
+* Brewing Stations and Big Barrels can no longer be duplicated by moving only some of their parts with Create, Simulated or Carry On
+* The Big Barrel now drops itself no matter which part of it you break
+* The Completionist Banner now gives Haste II as its tooltip says, instead of Haste I
+* Fixed broken characters in the saturation descriptions of the config and in the German food config texts
+* Breaking a Table without a tablecloth now shows wood particles instead of grey ones
+* Removed a stray bright pixel on the band of the blue Brewfest Hat
+* The German Completionist Banner tooltip now names the right reward and no longer has a typo
+* Added the missing German name for the Beer Elemental's attack
+* The Mining Effect height options on NeoForge no longer say "Below", Haste applies from that height up
+
+**Changed**
+* Config options on NeoForge now have the same names as on Fabric, in English and German
+* German info tooltips now show the key for filling drinks and say what the Brewing Station needs, like the English ones
+* Reworded several advancement descriptions and sound subtitles in English and German
+* German texts now spell ß consistently
+
+***
+
 [2.1.14]
 
 **Fixed**

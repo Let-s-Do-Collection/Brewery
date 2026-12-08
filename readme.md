@@ -18,15 +18,15 @@
 
 <br>
 
-Brewery brings the spirit of celebration into your world. Dry your ingredients, tend the barrels, refine your recipes and pour drinks worthy of a true brew festival.
+Brewery turns your village into a festival ground. Dry barley, oat and wheat, fire up a Brewing Station, age your drinks in the Big Barrel and serve beer by the mug.
 
 <br>
 
-Ozapft is. Brew beer, craft whiskey and turn your village into a lively festival ground.
+Ozapft is.
 
 <br>
 
-This version offers improved compatibility with [Let's Do] Farm & Charm, adding more items, refined recipes and expanded brewing features.
+Brewery builds on [Let's Do] Farm & Charm and adds its own items, recipes and brewing features.
 
 <br>
 
@@ -34,10 +34,11 @@ This version offers improved compatibility with [Let's Do] Farm & Charm, adding 
 
 <br>
 
-- Drying, brewing and drinking  
-- Brew your own Beer  
-- Brew your own Whiskey  
-- Refine ingredients and age your creations  
+- Dry barley, corn, oat and wheat, and gather wild hops  
+- Wooden, copper and netherite Brewing Stations  
+- Six beers, from wheat beer to nettle beer  
+- Nine whiskeys  
+- Age your drinks in the Big Barrel for better quality  
 
 <br>
 
@@ -49,13 +50,8 @@ Patience makes the perfect pour.
 
 <br>
 
-- Visit the Brew Festival and get yourself some beautiful attire  
+- Visit the Brew Festival and get yourself some festive attire  
 - Lederhosen, traditional shirts and Dirndl  
-- Embrace Bavarian-inspired festive fashion  
-
-<br>
-
-Dress for the celebration. Brew like a master.
 
 <br>
 
@@ -63,13 +59,13 @@ Dress for the celebration. Brew like a master.
 
 <br>
 
-- New Building Blocks and Food Blocks in Oktoberfest style  
-- Decorative elements inspired by traditional brew halls  
-- Create your own rustic tavern or festival grounds  
+- Bar counter, benches, tables, cabinets and sideboards  
+- Patterned wool and carpets  
+- Placeable festival food: pork knuckle, half chicken, dumplings, gingerbread and more  
 
 <br>
 
-Design your own tavern. Tap fresh from the barrel.
+Tap fresh from the barrel.
 
 <br>
 
